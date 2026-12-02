@@ -81,7 +81,7 @@ wheels = [
 
 [[package]]
 name = "aioshelly"
-version = "14.6.1"
+version = "14.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -92,9 +92,9 @@ dependencies = [
     { name = "yarl" },
     { name = "zeroconf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/01/c9/035012cddfe037fa53fcde91321f66283763feff0f5a62fac248b52f57e7/aioshelly-14.6.1.tar.gz", hash = "sha256:eed229601f02a2eff782cd345da356978e13bd2710f4da6d169ed5c8566998b7", size = 60453, upload-time = "2026-11-26T16:56:38.492Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bc/eb/d9932ecb3f5545c4ee2d40cf6220a8dc0d9a32c8bfef116ade3a58455591/aioshelly-14.7.0.tar.gz", hash = "sha256:85a11922ecb3d9ccfd1f0a636b6e2488a3cae6ae375d2b78d61ef55d0b9c7ca8", size = 60517, upload-time = "2026-12-01T21:40:46.232Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/97/23/756c892bc1b2e38a4ee86ee1d4211191bde5412da9e382bb71c019f2b171/aioshelly-14.6.1-py3-none-any.whl", hash = "sha256:e7ae00d5e5230035ba9c6f11d2760c714fe115b9cef4bd8186250869cb86d07d", size = 60539, upload-time = "2026-11-26T16:56:37.24Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/9d/effa3c9a5fd18e74ec89b8d1b3535e3255ef110456c6670ddea479dcc5e8/aioshelly-14.7.0-py3-none-any.whl", hash = "sha256:bfee19a0c0304dd859c9623da4147f6de983c1c12686dc076962aab3e0930481", size = 60619, upload-time = "2026-12-01T21:40:44.852Z" },
 ]
 
 [[package]]
@@ -693,7 +693,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "aiohttp", specifier = ">=3.14.5" },
-    { name = "aioshelly", specifier = ">=14.6.1" },
+    { name = "aioshelly", specifier = ">=14.7.0" },
     { name = "prometheus-client", specifier = ">=0.26.0" },
 ]
 
